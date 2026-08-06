@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Tran Minh Duc — Unity Developer focused on mobile gameplay systems, clean C# architecture, tooling, and performance.">
+    <meta name="theme-color" content="#0b0e16">
+    <meta property="og:title" content="Tran Minh Duc — Unity Developer">
+    <meta property="og:description" content="Mobile game development, gameplay systems, tooling, and performance in Unity and C#.">
+    <meta property="og:type" content="website">
+    <title>Tran Minh Duc — Unity Developer</title>
+    <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
+    <div class="page-glow page-glow-one" aria-hidden="true"></div>
+    <div class="page-glow page-glow-two" aria-hidden="true"></div>
+
+    <header class="site-header" data-header>
+        <div class="container nav-shell">
+            <a class="brand" href="#top" aria-label="Tran Minh Duc home">
+                <span class="brand-mark" aria-hidden="true">D</span>
+                <span class="brand-copy">
+                    <strong>Tran Minh Duc</strong>
+                    <small>Unity Developer</small>
+                </span>
+            </a>
+
+            <button class="nav-toggle" type="button" aria-label="Open navigation" aria-expanded="false" data-nav-toggle>
+                <span></span><span></span><span></span>
+            </button>
+
+            <nav class="site-nav" aria-label="Main navigation" data-nav>
+                <a href="#about">About</a>
+                <a href="#projects">Projects</a>
+                <a href="#skills">Skills</a>
+                <a href="#contact">Contact</a>
+                <a class="nav-cta" href="https://drive.google.com/file/d/1LF6OwAjbn6mbtGPeiL61lX6zC1qMElkH/view?usp=sharing" target="_blank" rel="noreferrer">Resume</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main-content">
+        <section class="hero section" id="top">
+            <div class="container hero-grid">
+                <div class="hero-copy reveal">
+                    <div class="eyebrow"><span class="status-dot"></span> Open to Unity development opportunities</div>
+                    <h1>I build <span>mobile game systems</span> that feel good to play and stay clean to maintain.</h1>
+                    <p class="hero-lead">
+                        Unity Developer with 3+ years of hands-on experience building mobile gameplay, UI flows,
+                        reusable systems, editor tooling, and production-ready features in C#.
+                    </p>
+                    <div class="hero-actions">
+                        <a class="button button-primary" href="#projects">
+                            View my work
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+                        </a>
+                        <a class="button button-ghost" href="https://github.com/ducgacon222" target="_blank" rel="noreferrer">
+                            GitHub profile
+                        </a>
+                    </div>
+                    <div class="hero-facts" aria-label="Quick profile facts">
+                        <div><strong>3+</strong><span>Years with Unity</span></div>
+                        <div><strong>13</strong><span>Unity projects documented</span></div>
+                        <div><strong>C#</strong><span>Primary language</span></div>
+                    </div>
+                </div>
+
+                <div class="hero-visual reveal reveal-delay-one" aria-label="Unity development code preview">
+                    <div class="visual-orbit orbit-one" aria-hidden="true"></div>
+                    <div class="visual-orbit orbit-two" aria-hidden="true"></div>
+                    <div class="code-window">
+                        <div class="window-bar">
+                            <div class="window-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+                            <span>PlayerAbilityController.cs</span>
+                            <span class="window-engine">UNITY</span>
+                        </div>
+                        <pre aria-label="C sharp example"><code><span class="code-keyword">public sealed class</span> <span class="code-type">PlayerAbilityController</span>
+    : <span class="code-type">MonoBehaviour</span>
+{
+    [<span class="code-type">SerializeField</span>]
+    <span class="code-keyword">private</span> AbilityConfig config;
+
+    <span class="code-keyword">public bool</span> TryActivate()
+    {
+        <span class="code-keyword">if</span> (!CanActivate())
+        {
+            <span class="code-keyword">return false</span>;
+        }
+
+        config.Effect.Play();
+        cooldown.Start(config.Duration);
+        <span class="code-keyword">return true</span>;
+    }
+}</code></pre>
+                        <div class="window-footer">
+                            <span><i class="ok-dot"></i> Maintainable gameplay code</span>
+                            <span>Unity 6 · C#</span>
+                        </div>
+                    </div>
+                    <div class="floating-chip chip-a">Gameplay Systems</div>
+                    <div class="floating-chip chip-b">Mobile Optimization</div>
+                    <div class="floating-chip chip-c">Editor Tooling</div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section intro-section" id="about">
+            <div class="container intro-grid">
+                <div class="section-heading reveal">
+                    <span class="section-index">01 / About</span>
+                    <h2>Unity-first developer with a practical production mindset.</h2>
+                </div>
+                <div class="about-copy reveal reveal-delay-one">
+                    <p>
+                        I focus on turning game ideas into reliable, responsive features: gameplay mechanics,
+                        state-driven flows, mobile UI, data configuration, debugging tools, and performance-conscious systems.
+                        I have explored arcade, merge, puzzle, simulation, survival, and
+                        creative mobile game loops.
+                    </p>
+                    <p>
+                        My main stack is Unity and C#. I also work with Cocos Creator and TypeScript when a project benefits
+                        from a lightweight web runtime, while keeping Unity development at the center of my career direction.
+                    </p>
+                    <div class="principles">
+                        <div>
+                            <span>01</span>
+                            <strong>Readable architecture</strong>
+                            <p>Clear responsibilities, useful abstractions, and no unnecessary complexity.</p>
+                        </div>
+                        <div>
+                            <span>02</span>
+                            <strong>Player-facing quality</strong>
+                            <p>Responsive input, understandable feedback, and polished moment-to-moment flow.</p>
+                        </div>
+                        <div>
+                            <span>03</span>
+                            <strong>Production awareness</strong>
+                            <p>Mobile constraints, profiling, maintainability, and efficient iteration with a team.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section projects-section" id="projects">
+            <div class="container">
+                <div class="projects-heading reveal">
+                    <div class="section-heading compact">
+                        <span class="section-index">02 / Selected work + archive</span>
+                        <h2>Games, prototypes, and systems.</h2>
+                    </div>
+                    <p>
+                        Unity projects come first. The original repositories for several archived projects are gone,
+                        so these cards preserve their scope and technical focus without presenting invented screenshots.
+                    </p>
+                </div>
+
+                <article class="featured-project reveal">
+                    <div class="project-media">
+                        <img src="assets/images/z-defense.gif" alt="Z Defense gameplay preview" width="1440" height="810">
+                        <div class="media-shade"></div>
+                        <span class="project-label">Featured Unity Project</span>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-number">01</div>
+                        <div>
+                            <div class="project-meta"><span>Unity</span><span>C#</span><span>Android</span><span>Mobile</span></div>
+                            <h3>Z Defense</h3>
+                            <p>
+                                A published mobile defense game built around surviving enemy waves, managing player and partner
+                                units, and reading enemy targets across escalating encounters. The project shows hands-on Unity
+                                work across combat systems, touch UI, feedback, and Android release flow.
+                            </p>
+                            <ul class="project-highlights">
+                                <li>Player, partner, weapons, and target-finding systems</li>
+                                <li>Enemy waves, bosses, map zones, and upgrade flow</li>
+                                <li>Android build and Google Play release</li>
+                            </ul>
+                            <div class="project-actions project-links">
+                                <a class="project-link github" href="https://github.com/ducgacon222" target="_blank" rel="noreferrer">
+                                    GitHub <span aria-hidden="true">↗</span>
+                                </a>
+                                <a class="project-link play" href="https://play.google.com/store/apps/details?id=bounce.Impostor.Monster.ZDefense" target="_blank" rel="noreferrer">
+                                    Google Play <span aria-hidden="true">↗</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <div class="project-grid">
+                    <article class="project-card reveal">
+                        <div class="card-media">
+                            <img src="assets/images/eat-all.gif" alt="Eat All gameplay preview" width="1200" height="645" loading="lazy">
+                            <span class="card-engine unity">Unity</span>
+                        </div>
+                        <div class="card-body">
+                            <div class="card-topline"><span>Unity 6</span></div>
+                            <h3>Eat All</h3>
+                            <p>A stylized 3D arcade loop where a growing slime eats target objects in timed arenas and unlocks access through XP.</p>
+                            <div class="card-tags"><span>C#</span><span>3D</span><span>URP</span><span>Addressables</span></div>
+                            <div class="project-links">
+                                <a class="project-link github" href="https://github.com/ducgacon222" target="_blank" rel="noreferrer" title="GitHub profile — replace with the project repository when available">GitHub <span aria-hidden="true">↗</span></a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card reveal reveal-delay-one">
+                        <div class="card-media">
+                            <img src="assets/images/backpack-assassin.gif" alt="Backpack Assassin gameplay preview" width="1200" height="645" loading="lazy">
+                            <span class="card-engine unity">Unity</span>
+                        </div>
+                        <div class="card-body">
+                            <div class="card-topline"><span>Unity 2022.3</span></div>
+                            <h3>Backpack Assassin</h3>
+                            <p>A 2D action roguelite focused on inventory-driven combat, wave encounters, bosses, talents, quests, and shop progression.</p>
+                            <div class="card-tags"><span>C#</span><span>2D</span><span>Roguelite</span><span>ScriptableObjects</span></div>
+                            <div class="project-links">
+                                <a class="project-link github" href="https://github.com/ducgacon222" target="_blank" rel="noreferrer" title="GitHub profile — replace with the project repository when available">GitHub <span aria-hidden="true">↗</span></a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card reveal">
+                        <div class="card-media">
+                            <img src="assets/images/die-again.gif" alt="Die Again gameplay preview" width="1200" height="645" loading="lazy">
+                            <span class="card-engine unity">Unity</span>
+                        </div>
+                        <div class="card-body">
+                            <div class="card-topline"><span>2D platformer</span></div>
+                            <h3>Die Again</h3>
+                            <p>A trap-dodging platformer built around precise movement, repeat attempts, and a reusable library of dangerous level elements.</p>
+                            <div class="card-tags"><span>C#</span><span>Rigidbody2D</span><span>Input</span><span>Level Systems</span></div>
+                            <div class="project-links">
+                                <a class="project-link github" href="https://github.com/ducgacon222" target="_blank" rel="noreferrer" title="GitHub profile — replace with the project repository when available">GitHub <span aria-hidden="true">↗</span></a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card reveal reveal-delay-one">
+                        <div class="card-media">
+                            <img src="assets/images/flower-keyboard.gif" alt="Flower Keyboard gameplay preview" width="1200" height="645" loading="lazy">
+                            <span class="card-engine unity">Unity</span>
+                        </div>
+                        <div class="card-body">
+                            <div class="card-topline"><span>Unity 2022.3</span></div>
+                            <h3>Flower Keyboard</h3>
+                            <p>A creative 2D composition tool where typed characters become flowers that can be arranged, transformed, and decorated.</p>
+                            <div class="card-tags"><span>C#</span><span>Creative Tools</span><span>UGUI</span><span>Touch</span></div>
+                            <div class="project-links">
+                                <a class="project-link github" href="https://github.com/ducgacon222" target="_blank" rel="noreferrer" title="GitHub profile — replace with the project repository when available">GitHub <span aria-hidden="true">↗</span></a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card reveal">
+                        <div class="card-media">
+                            <img src="assets/images/idol-life.gif" alt="Idol Life gameplay preview" width="1200" height="645" loading="lazy">
+                            <span class="card-engine unity">Unity</span>
+                        </div>
+                        <div class="card-body">
+                            <div class="card-topline"><span>Unity 2021.3</span></div>
+                            <h3>Idol Life</h3>
+                            <p>A 2D idol mini-game collection spanning dance timing, mukbang interactions, outfit selection, albums, and end-of-play summaries.</p>
+                            <div class="card-tags"><span>C#</span><span>Spine</span><span>Mini-games</span><span>Data</span></div>
+                            <div class="project-links">
+                                <a class="project-link github" href="https://github.com/ducgacon222" target="_blank" rel="noreferrer" title="GitHub profile — replace with the project repository when available">GitHub <span aria-hidden="true">↗</span></a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card reveal">
+                        <div class="card-media">
+                            <img src="assets/images/monster-merge.gif" alt="Monster Merge gameplay preview featuring a collection of colorful monsters" width="1200" height="586" loading="lazy">
+                            <span class="card-engine unity">Unity</span>
+                        </div>
+                        <div class="card-body">
+                            <div class="card-topline"><span>Unity 2021.3</span></div>
+                            <h3>Monster Merge</h3>
+                            <p>A published mobile merge game built around combining monsters, building a three-unit team, and progressing through battle stages.</p>
+                            <div class="card-tags"><span>C#</span><span>Merge</span><span>Team Strategy</span><span>Android</span></div>
+                            <div class="project-links">
+                                <a class="project-link github" href="https://github.com/ducgacon222" target="_blank" rel="noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+                                <a class="project-link play" href="https://play.google.com/store/apps/details?id=jstudio.Merge.Monster" target="_blank" rel="noreferrer">Google Play <span aria-hidden="true">↗</span></a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card reveal reveal-delay-one">
+                        <div class="card-media">
+                            <img src="assets/images/screw-pin-jam.svg" alt="Stylized illustration of the Screw Pin Jam physics puzzle" width="1200" height="700" loading="lazy">
+                            <span class="card-engine cocos">Cocos Creator</span>
+                        </div>
+                        <div class="card-body">
+                            <div class="card-topline"><span>2026</span></div>
+                            <h3>Screw Pin Jam Puzzle</h3>
+                            <p>A mobile-first physics puzzle playable demo demonstrating gameplay state design, responsive web layout, tooling, and release optimization.</p>
+                            <div class="card-tags"><span>TypeScript</span><span>Box2D</span><span>WebGL</span></div>
+                            <div class="project-links">
+                                <a class="project-link github" href="https://github.com/ducgacon222/ScrewPinJamPuzzle" target="_blank" rel="noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+                                <a class="project-link demo" href="https://ducgacon222.github.io/ScrewPinJamPuzzle/" target="_blank" rel="noreferrer">Live demo <span aria-hidden="true">↗</span></a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card reveal">
+                        <div class="card-media">
+                            <img src="assets/images/makeup-zombie.gif" alt="Makeup Zombie gameplay preview" width="1200" height="586" loading="lazy">
+                            <span class="card-engine unity">Unity</span>
+                        </div>
+                        <div class="card-body">
+                            <div class="card-topline"><span>2023</span></div>
+                            <h3>Makeup Zombie</h3>
+                            <p>A mobile transformation game combining guided interactions, visual feedback, and a casual step-by-step progression loop.</p>
+                            <div class="card-tags"><span>C#</span><span>Interaction</span><span>UI Flow</span></div>
+                            <div class="project-links">
+                                <a class="project-link github" href="https://github.com/ducgacon222" target="_blank" rel="noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+                                <a class="project-link play" href="https://play.google.com/store/apps/details?id=bounce.Transform.Kit.Makeup.ASMR" target="_blank" rel="noreferrer">Google Play <span aria-hidden="true">↗</span></a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card reveal reveal-delay-one">
+                        <div class="card-media">
+                            <img src="assets/images/pixel-color.gif" alt="Pixel Color gameplay preview" width="1200" height="586" loading="lazy">
+                            <span class="card-engine unity">Unity</span>
+                        </div>
+                        <div class="card-body">
+                            <div class="card-topline"><span>2022–2023</span></div>
+                            <h3>Pixel Color</h3>
+                            <p>A color-by-number mobile game focused on simple touch controls, content presentation, and a relaxed completion loop.</p>
+                            <div class="card-tags"><span>C#</span><span>Touch Input</span><span>Content</span></div>
+                            <div class="project-links">
+                                <a class="project-link github" href="https://github.com/ducgacon222" target="_blank" rel="noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+                                <a class="project-link play" href="https://play.google.com/store/apps/details?id=bounce.Paint.By.Number" target="_blank" rel="noreferrer">Google Play <span aria-hidden="true">↗</span></a>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="project-card reveal">
+                        <div class="card-media">
+                            <img src="assets/images/merge-fruit-2d.gif" alt="Merge Fruit 2D gameplay preview" width="1200" height="645" loading="lazy">
+                            <span class="card-engine unity">Unity</span>
+                        </div>
+                        <div class="card-body">
+                            <div class="card-topline"><span>Unity 2022.3</span></div>
+                            <h3>Merge Fruit 2D</h3>
+                            <p>A physics-based merge game where matching fruit creates the next tier while players chase score, high scores, and board space.</p>
+                            <div class="card-tags"><span>C#</span><span>Physics</span><span>Pooling</span><span>Save Data</span></div>
+                            <div class="project-links">
+                                <a class="project-link github" href="https://github.com/ducgacon222" target="_blank" rel="noreferrer" title="GitHub profile — replace with the project repository when available">GitHub <span aria-hidden="true">↗</span></a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card reveal reveal-delay-one">
+                        <div class="card-media">
+                            <img src="assets/images/sorting-sushi-bar.gif" alt="Sorting Sushi Bar gameplay preview" width="1200" height="645" loading="lazy">
+                            <span class="card-engine unity">Unity</span>
+                        </div>
+                        <div class="card-body">
+                            <div class="card-topline"><span>Unity 6</span></div>
+                            <h3>Sorting Sushi Bar</h3>
+                            <p>A timed sorting puzzle about routing sushi groups into matching food boxes or temporary waiting places under pressure.</p>
+                            <div class="card-tags"><span>C#</span><span>Object Pooling</span><span>Addressables</span><span>Input System</span></div>
+                            <div class="project-links">
+                                <a class="project-link github" href="https://github.com/ducgacon222" target="_blank" rel="noreferrer" title="GitHub profile — replace with the project repository when available">GitHub <span aria-hidden="true">↗</span></a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card reveal reveal-delay-one">
+                        <div class="card-media">
+                            <img src="assets/images/tick-tock-trend.gif" alt="Tick Tock Trend gameplay preview" width="1200" height="645" loading="lazy">
+                            <span class="card-engine unity">Unity</span>
+                        </div>
+                        <div class="card-body">
+                            <div class="card-topline"><span>Unity 2022.3</span></div>
+                            <h3>Tick Tock Trend</h3>
+                            <p>A touch-first collection of compact mini-games covering gesture interactions, scratch cards, page curls, knife hits, and level data.</p>
+                            <div class="card-tags"><span>C#</span><span>Touch</span><span>Mini-games</span><span>Level Data</span></div>
+                            <div class="project-links">
+                                <a class="project-link github" href="https://github.com/ducgacon222" target="_blank" rel="noreferrer" title="GitHub profile — replace with the project repository when available">GitHub <span aria-hidden="true">↗</span></a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card reveal">
+                        <div class="card-media">
+                            <img src="assets/images/toilet-war.gif" alt="Toilet War gameplay preview" width="1200" height="645" loading="lazy">
+                            <span class="card-engine unity">Unity</span>
+                        </div>
+                        <div class="card-body">
+                            <div class="card-topline"><span>Unity 2021.3</span></div>
+                            <h3>Toilet War</h3>
+                            <p>A 3D merge-battle and wave-defense concept built around dragging units, combining power, surviving enemies, and upgrading a world map.</p>
+                            <div class="card-tags"><span>C#</span><span>3D</span><span>Merge</span><span>Wave Defense</span></div>
+                            <div class="project-links">
+                                <a class="project-link github" href="https://github.com/ducgacon222" target="_blank" rel="noreferrer" title="GitHub profile — replace with the project repository when available">GitHub <span aria-hidden="true">↗</span></a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section skills-section" id="skills">
+            <div class="container skills-layout">
+                <div class="section-heading reveal">
+                    <span class="section-index">03 / Capabilities</span>
+                    <h2>What I bring to a game team.</h2>
+                    <p>Skills are grouped by the work they enable, not arbitrary percentage bars.</p>
+                </div>
+
+                <div class="skills-list">
+                    <article class="skill-row reveal">
+                        <div class="skill-icon" aria-hidden="true">01</div>
+                        <div>
+                            <h3>Unity Gameplay Development</h3>
+                            <p>Gameplay mechanics, state machines, physics integration, input, camera behavior, feedback, and reusable feature systems.</p>
+                        </div>
+                        <div class="skill-tech"><span>Unity</span><span>C#</span><span>URP</span><span>New Input System</span></div>
+                    </article>
+
+                    <article class="skill-row reveal">
+                        <div class="skill-icon" aria-hidden="true">02</div>
+                        <div>
+                            <h3>Mobile UI & Production Flow</h3>
+                            <p>Responsive screens, touch-friendly interactions, configuration through Inspector, build preparation, debugging, and release iteration.</p>
+                        </div>
+                        <div class="skill-tech"><span>UGUI</span><span>TextMeshPro</span><span>Android</span><span>Profiling</span></div>
+                    </article>
+
+                    <article class="skill-row reveal">
+                        <div class="skill-icon" aria-hidden="true">03</div>
+                        <div>
+                            <h3>Architecture & Tooling</h3>
+                            <p>Readable object-oriented code, SOLID principles where they add value, data-driven design, pooling, editor utilities, and maintainable workflows.</p>
+                        </div>
+                        <div class="skill-tech"><span>OOP</span><span>SOLID</span><span>Pooling</span><span>Editor Tools</span></div>
+                    </article>
+
+                    <article class="skill-row reveal">
+                        <div class="skill-icon" aria-hidden="true">04</div>
+                        <div>
+                            <h3>Cross-engine Web Experience</h3>
+                            <p>Lightweight web gameplay, TypeScript, mobile browser responsiveness, WebGL constraints, and playable-ad style delivery.</p>
+                        </div>
+                        <div class="skill-tech"><span>Cocos Creator</span><span>TypeScript</span><span>WebGL</span><span>Box2D</span></div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section contact-section" id="contact">
+            <div class="container contact-card reveal">
+                <div class="contact-copy">
+                    <span class="section-index">04 / Contact</span>
+                    <h2>Let’s build a game players enjoy and developers can maintain.</h2>
+                    <p>I am interested in Unity Developer opportunities involving gameplay systems, mobile development, and production-focused engineering.</p>
+                </div>
+                <div class="contact-panel">
+                    <!-- Replace these three placeholder values with your real contact details. -->
+                    <div class="contact-details" aria-label="Contact information">
+                        <div class="contact-detail">
+                            <span class="contact-detail-icon" aria-hidden="true">
+                                <svg viewBox="0 0 24 24"><path d="M7.2 3.8 9.1 8 6.9 9.8c1.2 2.5 3.1 4.4 5.6 5.6l1.8-2.2 4.2 1.9-.8 3.4c-.2.9-1.1 1.5-2 1.3A15.7 15.7 0 0 1 4.2 6.1c-.2-.9.4-1.8 1.3-2l1.7-.3Z"/></svg>
+                            </span>
+                            <span><small>Phone</small><strong class="contact-placeholder">+84 xxx xxx xxx</strong></span>
+                        </div>
+                        <div class="contact-detail">
+                            <span class="contact-detail-icon" aria-hidden="true">
+                                <svg viewBox="0 0 24 24"><path d="M3.5 6.5h17v11h-17zM4.2 7.2 12 13l7.8-5.8"/></svg>
+                            </span>
+                            <span><small>Email</small><strong class="contact-placeholder">your.email@example.com</strong></span>
+                        </div>
+                        <div class="contact-detail">
+                            <span class="contact-detail-icon" aria-hidden="true">
+                                <svg viewBox="0 0 24 24"><path d="M12 21s6-5.3 6-11a6 6 0 1 0-12 0c0 5.7 6 11 6 11Z"/><circle cx="12" cy="10" r="2"/></svg>
+                            </span>
+                            <span><small>Location</small><strong class="contact-placeholder">Your city, Vietnam</strong></span>
+                        </div>
+                    </div>
+                    <div class="contact-actions">
+                        <a class="button button-primary" href="https://www.linkedin.com/in/tran-minh-duc-1547b9215" target="_blank" rel="noreferrer">Connect on LinkedIn</a>
+                        <a class="button button-ghost" href="https://github.com/ducgacon222" target="_blank" rel="noreferrer">Explore GitHub</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <div>
+                <strong>Tran Minh Duc</strong>
+                <span>Unity Developer · Vietnam</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js" defer></script>
+</body>
+</html>
