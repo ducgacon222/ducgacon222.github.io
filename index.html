@@ -71,33 +71,114 @@
                 <div class="hero-visual reveal reveal-delay-one" aria-label="Unity development code preview">
                     <div class="visual-orbit orbit-one" aria-hidden="true"></div>
                     <div class="visual-orbit orbit-two" aria-hidden="true"></div>
-                    <div class="code-window">
+                    <div class="code-window" data-code-showcase>
                         <div class="window-bar">
                             <div class="window-dots" aria-hidden="true"><span></span><span></span><span></span></div>
-                            <span>PlayerAbilityController.cs</span>
-                            <span class="window-engine">UNITY</span>
+                            <div class="window-title">
+                                <span class="window-path">Gameplay/Abilities/</span>
+                                <span data-code-title>AbilityService.cs</span>
+                            </div>
+                            <span class="window-engine"><span class="engine-mark">◈</span> SOLID</span>
                         </div>
-                        <pre aria-label="C sharp example"><code><span class="code-keyword">public sealed class</span> <span class="code-type">PlayerAbilityController</span>
-    : <span class="code-type">MonoBehaviour</span>
-{
-    [<span class="code-type">SerializeField</span>]
-    <span class="code-keyword">private</span> AbilityConfig config;
 
-    <span class="code-keyword">public bool</span> TryActivate()
-    {
-        <span class="code-keyword">if</span> (!CanActivate())
-        {
-            <span class="code-keyword">return false</span>;
-        }
+                        <div class="code-workspace">
+                            <div class="code-files" role="tablist" aria-label="SOLID code examples">
+                                <span class="code-files-label">ARCHITECTURE</span>
+                                <button class="code-file is-active" type="button" role="tab" aria-selected="true" aria-controls="code-panel-service" data-code-tab="service" data-code-title="AbilityService.cs" data-code-principle="DIP · depends on abstractions">
+                                    <span class="code-file-icon">C#</span>
+                                    <span class="code-file-name">AbilityService.cs</span>
+                                    <span class="code-file-principle">DIP</span>
+                                </button>
+                                <button class="code-file" type="button" role="tab" aria-selected="false" aria-controls="code-panel-effects" data-code-tab="effects" data-code-title="IAbilityEffect.cs" data-code-principle="OCP · add effects without edits">
+                                    <span class="code-file-icon">C#</span>
+                                    <span class="code-file-name">IAbilityEffect.cs</span>
+                                    <span class="code-file-principle">OCP</span>
+                                </button>
+                                <button class="code-file" type="button" role="tab" aria-selected="false" aria-controls="code-panel-data" data-code-tab="data" data-code-title="AbilityData.cs" data-code-principle="SRP · data stays data">
+                                    <span class="code-file-icon">SO</span>
+                                    <span class="code-file-name">AbilityData.cs</span>
+                                    <span class="code-file-principle">SRP</span>
+                                </button>
+                                <button class="code-file" type="button" role="tab" aria-selected="false" aria-controls="code-panel-cooldown" data-code-tab="cooldown" data-code-title="CooldownPolicy.cs" data-code-principle="ISP · small contracts">
+                                    <span class="code-file-icon">C#</span>
+                                    <span class="code-file-name">CooldownPolicy.cs</span>
+                                    <span class="code-file-principle">ISP</span>
+                                </button>
+                            </div>
 
-        config.Effect.Play();
-        cooldown.Start(config.Duration);
-        <span class="code-keyword">return true</span>;
-    }
-}</code></pre>
+                            <div class="code-editor">
+                                <div class="code-editor-meta">
+                                    <span><i class="code-live-dot"></i> <span data-code-path>AbilityService.cs</span></span>
+                                    <span class="code-principle" data-code-principle>DIP · depends on abstractions</span>
+                                </div>
+
+                                <div class="code-panels">
+                                    <pre class="code-panel is-active" id="code-panel-service" role="tabpanel" data-code-panel="service" aria-label="AbilityService C sharp example"><code><span class="code-line"><span class="code-line-number">01</span><span class="code-content"><span class="code-keyword">public sealed class</span> <span class="code-type">AbilityService</span></span></span>
+<span class="code-line"><span class="code-line-number">02</span><span class="code-content">{</span></span>
+<span class="code-line"><span class="code-line-number">03</span><span class="code-content">    <span class="code-keyword">private readonly</span> <span class="code-type">IAbilityRepository</span> repo;</span></span>
+<span class="code-line"><span class="code-line-number">04</span><span class="code-content">    <span class="code-keyword">private readonly</span> <span class="code-type">IEffectPlayer</span> effects;</span></span>
+<span class="code-line"><span class="code-line-number">05</span><span class="code-content">    <span class="code-comment">// injected dependencies</span></span></span>
+<span class="code-line"><span class="code-line-number">06</span><span class="code-content"></span></span>
+<span class="code-line"><span class="code-line-number">07</span><span class="code-content">    <span class="code-keyword">public bool</span> TryUse(<span class="code-type">string</span> id)</span></span>
+<span class="code-line"><span class="code-line-number">08</span><span class="code-content">    {</span></span>
+<span class="code-line"><span class="code-line-number">09</span><span class="code-content">        <span class="code-keyword">var</span> ability = repository.Get(id);</span></span>
+<span class="code-line"><span class="code-line-number">10</span><span class="code-content">        <span class="code-keyword">if</span> (!ability.CanUse()) <span class="code-keyword">return false</span>;</span></span>
+<span class="code-line"><span class="code-line-number">11</span><span class="code-content">        effects.Play(ability.Effect);</span></span>
+<span class="code-line"><span class="code-line-number">12</span><span class="code-content">        ability.Consume();</span></span>
+<span class="code-line"><span class="code-line-number">13</span><span class="code-content">        <span class="code-keyword">return true</span>;</span></span>
+<span class="code-line"><span class="code-line-number">14</span><span class="code-content">    }</span></span>
+<span class="code-line"><span class="code-line-number">15</span><span class="code-content">}</span></span></code></pre>
+
+                                    <pre class="code-panel" id="code-panel-effects" role="tabpanel" data-code-panel="effects" aria-label="IAbilityEffect C sharp example" hidden><code><span class="code-line"><span class="code-line-number">01</span><span class="code-content"><span class="code-keyword">public interface</span> <span class="code-type">IAbilityEffect</span></span></span>
+<span class="code-line"><span class="code-line-number">02</span><span class="code-content">{</span></span>
+<span class="code-line"><span class="code-line-number">03</span><span class="code-content">    <span class="code-type">void</span> Play(<span class="code-type">AbilityContext</span> context);</span></span>
+<span class="code-line"><span class="code-line-number">04</span><span class="code-content">}</span></span>
+<span class="code-line"><span class="code-line-number">05</span><span class="code-content"></span></span>
+<span class="code-line"><span class="code-line-number">06</span><span class="code-content"><span class="code-keyword">public sealed class</span> <span class="code-type">EffectPipeline</span></span></span>
+<span class="code-line"><span class="code-line-number">07</span><span class="code-content">{</span></span>
+<span class="code-line"><span class="code-line-number">08</span><span class="code-content">    <span class="code-keyword">private readonly</span> <span class="code-type">IAbilityEffect</span>[] effects;</span></span>
+<span class="code-line"><span class="code-line-number">09</span><span class="code-content"></span></span>
+<span class="code-line"><span class="code-line-number">10</span><span class="code-content">    <span class="code-keyword">public void</span> Play(<span class="code-type">AbilityContext</span> context)</span></span>
+<span class="code-line"><span class="code-line-number">11</span><span class="code-content">    {</span></span>
+<span class="code-line"><span class="code-line-number">12</span><span class="code-content">        <span class="code-keyword">foreach</span> (<span class="code-keyword">var</span> effect <span class="code-keyword">in</span> effects)</span></span>
+<span class="code-line"><span class="code-line-number">13</span><span class="code-content">            effect.Play(context);</span></span>
+<span class="code-line"><span class="code-line-number">14</span><span class="code-content">    }</span></span>
+<span class="code-line"><span class="code-line-number">15</span><span class="code-content">}</span></span></code></pre>
+
+                                    <pre class="code-panel" id="code-panel-data" role="tabpanel" data-code-panel="data" aria-label="AbilityData ScriptableObject example" hidden><code><span class="code-line"><span class="code-line-number">01</span><span class="code-content">[<span class="code-type">CreateAssetMenu</span>(menuName = <span class="code-string">&quot;Game/Ability&quot;</span>)]</span></span>
+<span class="code-line"><span class="code-line-number">02</span><span class="code-content"><span class="code-keyword">public sealed class</span> <span class="code-type">AbilityData</span> : <span class="code-type">ScriptableObject</span></span></span>
+<span class="code-line"><span class="code-line-number">03</span><span class="code-content">{</span></span>
+<span class="code-line"><span class="code-line-number">04</span><span class="code-content">    [<span class="code-type">SerializeField</span>] <span class="code-keyword">private</span> <span class="code-type">string</span> id;</span></span>
+<span class="code-line"><span class="code-line-number">05</span><span class="code-content">    [<span class="code-type">SerializeField</span>] <span class="code-keyword">private int</span> charges = 1;</span></span>
+<span class="code-line"><span class="code-line-number">06</span><span class="code-content"></span></span>
+<span class="code-line"><span class="code-line-number">07</span><span class="code-content">    <span class="code-keyword">public string</span> Id =&gt; id;</span></span>
+<span class="code-line"><span class="code-line-number">08</span><span class="code-content">    <span class="code-keyword">public</span> <span class="code-type">EffectData</span> Effect { <span class="code-keyword">get</span>; <span class="code-keyword">private set</span>; }</span></span>
+<span class="code-line"><span class="code-line-number">09</span><span class="code-content"></span></span>
+<span class="code-line"><span class="code-line-number">10</span><span class="code-content">    <span class="code-keyword">public bool</span> CanUse() =&gt; charges &gt; 0;</span></span>
+<span class="code-line"><span class="code-line-number">11</span><span class="code-content">    <span class="code-keyword">public void</span> Consume() =&gt; charges--;</span></span>
+<span class="code-line"><span class="code-line-number">12</span><span class="code-content">}</span></span></code></pre>
+
+                                    <pre class="code-panel" id="code-panel-cooldown" role="tabpanel" data-code-panel="cooldown" aria-label="Cooldown policy example" hidden><code><span class="code-line"><span class="code-line-number">01</span><span class="code-content"><span class="code-keyword">public interface</span> <span class="code-type">ICooldown</span></span></span>
+<span class="code-line"><span class="code-line-number">02</span><span class="code-content">{</span></span>
+<span class="code-line"><span class="code-line-number">03</span><span class="code-content">    <span class="code-type">bool</span> IsReady { <span class="code-keyword">get</span>; }</span></span>
+<span class="code-line"><span class="code-line-number">04</span><span class="code-content">    <span class="code-type">void</span> Start(<span class="code-type">float</span> seconds);</span></span>
+<span class="code-line"><span class="code-line-number">05</span><span class="code-content">}</span></span>
+<span class="code-line"><span class="code-line-number">06</span><span class="code-content"></span></span>
+<span class="code-line"><span class="code-line-number">07</span><span class="code-content"><span class="code-keyword">public sealed class</span> <span class="code-type">Cooldown</span> : <span class="code-type">ICooldown</span></span></span>
+<span class="code-line"><span class="code-line-number">08</span><span class="code-content">{</span></span>
+<span class="code-line"><span class="code-line-number">09</span><span class="code-content">    <span class="code-keyword">private</span> <span class="code-type">float</span> remaining;</span></span>
+<span class="code-line"><span class="code-line-number">10</span><span class="code-content">    <span class="code-keyword">public bool</span> IsReady =&gt; remaining &lt;= 0f;</span></span>
+<span class="code-line"><span class="code-line-number">11</span><span class="code-content"></span></span>
+<span class="code-line"><span class="code-line-number">12</span><span class="code-content">    <span class="code-keyword">public void</span> Start(<span class="code-type">float</span> seconds)</span></span>
+<span class="code-line"><span class="code-line-number">13</span><span class="code-content">        =&gt; remaining = seconds;</span></span>
+<span class="code-line"><span class="code-line-number">14</span><span class="code-content">}</span></span></code></pre>
+                                </div>
+                            </div>
+                        </div>
+
                         <div class="window-footer">
-                            <span><i class="ok-dot"></i> Maintainable gameplay code</span>
-                            <span>Unity 6 · C#</span>
+                            <span><i class="ok-dot"></i> SOLID in practice · small, testable contracts</span>
+                            <span>Unity 6 · C# · 4 files</span>
                         </div>
                     </div>
                     <div class="floating-chip chip-a">Gameplay Systems</div>
@@ -162,7 +243,7 @@
                     <div class="project-media">
                         <img src="assets/images/z-defense.gif" alt="Z Defense gameplay preview" width="1440" height="810">
                         <div class="media-shade"></div>
-                        <span class="project-label">Featured Unity Project</span>
+                        <span class="project-label">Unity</span>
                     </div>
                     <div class="project-content">
                         <div class="project-number">01</div>
